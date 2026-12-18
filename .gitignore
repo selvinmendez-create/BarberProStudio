@@ -1,0 +1,11 @@
+# Credenciales
+/config/conexion.php
+
+# Base de datos y copias
+/database/
+/BarberProStudio.zip
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
